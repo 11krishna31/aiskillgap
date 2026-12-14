@@ -1,0 +1,17 @@
+RAVEN VERCEL DEPLOYMENT CHECKLIST
+
+[ ] Create Supabase project
+[ ] Copy Supabase PostgreSQL URI into SUPABASE_DB_URL
+[ ] Generate and set RAVEN_SECRET_KEY
+[ ] Set RAVEN_ADMIN_EMAIL and RAVEN_ADMIN_PASSWORD before first API request
+[ ] Set CORS_ORIGINS to the deployed Vercel domain
+[ ] Push package contents to GitHub
+[ ] Import as Next.js project in Vercel
+[ ] Add environment variables in Vercel
+[ ] Deploy and test /api/health
+[ ] Register student, sign in, save profile, upload resume
+[ ] Run a custom job analysis and verify results persist after refresh
+[ ] Test recommendations and progress persistence
+[ ] Export account data and verify output
+[ ] Migrate existing SQLite records before switching real users
+[ ] Complete feature parity checklist in README before decommissioning Streamlit
